@@ -1,0 +1,18 @@
+{
+  "name": "swaglabs-pw-mcp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "@playwright/test": "^1.58.2",
+    "zod": "^4.3.6"
+  }
+}

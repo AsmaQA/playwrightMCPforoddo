@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "swaglabs-pw-mcp": {
+      "command": "node",
+      "args": ["mcp/server.js"]
+    }
+  }
+}
